@@ -1,0 +1,684 @@
+{
+  "version": "1.0.0",
+  "formatSpec": {
+    "upAxis": "Y",
+    "forwardAxis": "+Z",
+    "groundedAtY": 0
+  },
+  "characters": [
+    {
+      "id": "ch_01_caoweining",
+      "name": "曹伟宁",
+      "role": "先导角色",
+      "number": "01",
+      "styles": [
+        {
+          "id": "c",
+          "label": "二次元 3D",
+          "ratio": "1:5",
+          "heightMeters": 1.65,
+          "previewPath": "/assets/runtime/ch_01_caoweining/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_01_caoweining/style_c/front.png",
+            "side": "/assets/runtime/ch_01_caoweining/style_c/side.png",
+            "back": "/assets/runtime/ch_01_caoweining/style_c/back.png"
+          },
+          "defaultOutfit": "casual_black_tee",
+          "outfits": [
+            {
+              "id": "casual_black_tee",
+              "label": "日常纯黑 T 恤",
+              "modelPath": "/assets/runtime/ch_01_caoweining/style_c/outfits/casual_black_tee.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 3.36,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 63555,
+                  "triangles": 78000,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.3497,
+                    0,
+                    -0.1035
+                  ],
+                  "max": [
+                    0.3501,
+                    1.1586,
+                    0.1225
+                  ],
+                  "size": [
+                    0.6998,
+                    1.1586,
+                    0.2261
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 78000 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 3528116
+              }
+            },
+            {
+              "id": "school_jacket",
+              "label": "蓝灰校服外套",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "glasses_silver",
+              "label": "银丝大框眼镜",
+              "slot": "eyewear",
+              "enabledByDefault": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch_02_chenyibo",
+      "name": "陈怡博",
+      "role": "最帅之人",
+      "number": "02",
+      "styles": [
+        {
+          "id": "c",
+          "label": "Clean Fit v3",
+          "ratio": "1:5.5",
+          "heightMeters": 1.78,
+          "previewPath": "/assets/runtime/ch_02_chenyibo/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_02_chenyibo/style_c/front.png",
+            "side": "/assets/runtime/ch_02_chenyibo/style_c/side.png",
+            "back": "/assets/runtime/ch_02_chenyibo/style_c/back.png"
+          },
+          "defaultOutfit": "cleanfit_jacket",
+          "outfits": [
+            {
+              "id": "cleanfit_jacket",
+              "label": "Clean Fit 炭黑短夹克",
+              "modelPath": "/assets/runtime/ch_02_chenyibo/style_c/outfits/cleanfit_jacket.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 4.21,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 81463,
+                  "triangles": 77986,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.352,
+                    0,
+                    -0.0967
+                  ],
+                  "max": [
+                    0.3487,
+                    1.1559,
+                    0.1158
+                  ],
+                  "size": [
+                    0.7007,
+                    1.1559,
+                    0.2125
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 77986 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 4411736
+              }
+            },
+            {
+              "id": "winter_puffer_black",
+              "label": "雪景黑羽绒服",
+              "modelPath": null
+            },
+            {
+              "id": "sport_white_tee",
+              "label": "黑白条纹运动短袖",
+              "modelPath": null
+            },
+            {
+              "id": "campus_polo",
+              "label": "蓝白学院 Polo 校服",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "silver_chain",
+              "label": "极简细银链",
+              "slot": "neck",
+              "enabledByDefault": true
+            },
+            {
+              "id": "minimal_watch",
+              "label": "冷银极简腕表",
+              "slot": "wrist_l",
+              "enabledByDefault": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch_03_weijunhao",
+      "name": "卫俊浩",
+      "role": "卷毛松弛担当",
+      "number": "03",
+      "styles": [
+        {
+          "id": "c",
+          "label": "二次元 3D",
+          "ratio": "1:5.2",
+          "heightMeters": 1.73,
+          "previewPath": "/assets/runtime/ch_03_weijunhao/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_03_weijunhao/style_c/front.png",
+            "side": "/assets/runtime/ch_03_weijunhao/style_c/side.png",
+            "back": "/assets/runtime/ch_03_weijunhao/style_c/back.png"
+          },
+          "defaultOutfit": "cleanfit_halfzip",
+          "outfits": [
+            {
+              "id": "cleanfit_halfzip",
+              "label": "暖燕麦灰半拉链卫衣",
+              "modelPath": "/assets/runtime/ch_03_weijunhao/style_c/outfits/cleanfit_halfzip.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 4.17,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 72033,
+                  "triangles": 77999,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.3194,
+                    0,
+                    -0.1077
+                  ],
+                  "max": [
+                    0.321,
+                    1.1641,
+                    0.1305
+                  ],
+                  "size": [
+                    0.6404,
+                    1.1641,
+                    0.2382
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 77999 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 4370092
+              }
+            },
+            {
+              "id": "campus_knit_vest",
+              "label": "藏青麻花针织背心",
+              "modelPath": null
+            },
+            {
+              "id": "westlake_white_tee",
+              "label": "西湖清爽白T夏装",
+              "modelPath": null
+            },
+            {
+              "id": "gray_zip_hoodie",
+              "label": "浅麻灰连帽开衫叠穿",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "glasses_black_square",
+              "label": "黑框板材方镜",
+              "slot": "eyewear",
+              "enabledByDefault": true
+            },
+            {
+              "id": "cap_beige_baseball",
+              "label": "米白弯檐棒球帽",
+              "slot": "head_top",
+              "enabledByDefault": false
+            },
+            {
+              "id": "earbuds_white",
+              "label": "白色无线耳机",
+              "slot": "ear_l",
+              "enabledByDefault": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch_04_wanglinhao",
+      "name": "王琳皓",
+      "role": "阳光酒窝少年",
+      "number": "04",
+      "styles": [
+        {
+          "id": "c",
+          "label": "二次元 3D",
+          "ratio": "1:5.4",
+          "heightMeters": 1.76,
+          "previewPath": "/assets/runtime/ch_04_wanglinhao/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_04_wanglinhao/style_c/front.png",
+            "side": "/assets/runtime/ch_04_wanglinhao/style_c/side.png",
+            "back": "/assets/runtime/ch_04_wanglinhao/style_c/back.png"
+          },
+          "defaultOutfit": "olive_work_jacket",
+          "outfits": [
+            {
+              "id": "olive_work_jacket",
+              "label": "橄榄灰绿工装夹克叠穿",
+              "modelPath": "/assets/runtime/ch_04_wanglinhao/style_c/outfits/olive_work_jacket.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 13.13,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 180542,
+                  "triangles": 160000,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.3474,
+                    -0.0003,
+                    -0.0976
+                  ],
+                  "max": [
+                    0.3399,
+                    1.159,
+                    0.1249
+                  ],
+                  "size": [
+                    0.6874,
+                    1.1593,
+                    0.2225
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 160000 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 13768560
+              }
+            },
+            {
+              "id": "navy_hoodie_burgundy",
+              "label": "深藏青连帽卫衣配酒红 T",
+              "modelPath": null
+            },
+            {
+              "id": "westlake_lavender_windbreaker",
+              "label": "纯黑轻机能风衣配烟紫 T",
+              "modelPath": null
+            },
+            {
+              "id": "indigo_classroom_tee",
+              "label": "靛蓝落肩短袖配花灰卫裤",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "wrist_band_black",
+              "label": "极简黑色窄款运动手环",
+              "slot": "wrist_l",
+              "enabledByDefault": true
+            },
+            {
+              "id": "glasses_black_wellington",
+              "label": "黑色板材圆角大框眼镜",
+              "slot": "eyewear",
+              "enabledByDefault": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch_05_hexinrun",
+      "name": "何忻润",
+      "role": "清冷净白高瘦担当",
+      "number": "05",
+      "styles": [
+        {
+          "id": "c",
+          "label": "二次元 3D",
+          "ratio": "1:5.6",
+          "heightMeters": 1.82,
+          "previewPath": "/assets/runtime/ch_05_hexinrun/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_05_hexinrun/style_c/front.png",
+            "side": "/assets/runtime/ch_05_hexinrun/style_c/side.png",
+            "back": "/assets/runtime/ch_05_hexinrun/style_c/back.png"
+          },
+          "defaultOutfit": "ice_mist_overshirt",
+          "outfits": [
+            {
+              "id": "ice_mist_overshirt",
+              "label": "冰雾灰蓝短款衬衫夹克",
+              "modelPath": "/assets/runtime/ch_05_hexinrun/style_c/outfits/ice_mist_overshirt.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 13.69,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 177309,
+                  "triangles": 160000,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.3424,
+                    0,
+                    -0.0995
+                  ],
+                  "max": [
+                    0.3417,
+                    1.167,
+                    0.1199
+                  ],
+                  "size": [
+                    0.684,
+                    1.167,
+                    0.2195
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 160000 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 14359004
+              }
+            },
+            {
+              "id": "navy_campus_blazer",
+              "label": "深海军蓝学院西装",
+              "modelPath": null
+            },
+            {
+              "id": "pure_black_contrast_tee",
+              "label": "极简纯黑显白短袖",
+              "modelPath": null
+            },
+            {
+              "id": "freedom_white_tee",
+              "label": "日常森林绿字白T",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "glasses_browline_silver",
+              "label": "黑眉线细银半框眼镜",
+              "slot": "eyewear",
+              "enabledByDefault": true
+            },
+            {
+              "id": "minimal_silver_watch",
+              "label": "极简冷银小表盘腕表",
+              "slot": "wrist_l",
+              "enabledByDefault": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch_06_mazhenghao",
+      "name": "马峥豪",
+      "role": "盖眉黑框拽萌少年",
+      "number": "06",
+      "styles": [
+        {
+          "id": "c",
+          "label": "二次元 3D",
+          "ratio": "1:5.4",
+          "heightMeters": 1.75,
+          "previewPath": "/assets/runtime/ch_06_mazhenghao/style_c/preview.png",
+          "views": {
+            "front": "/assets/runtime/ch_06_mazhenghao/style_c/front.png",
+            "side": "/assets/runtime/ch_06_mazhenghao/style_c/side.png",
+            "back": "/assets/runtime/ch_06_mazhenghao/style_c/back.png"
+          },
+          "defaultOutfit": "vintage_burgundy_blouson",
+          "outfits": [
+            {
+              "id": "vintage_burgundy_blouson",
+              "label": "复古暗砖酒红短款翻领夹克",
+              "modelPath": "/assets/runtime/ch_06_mazhenghao/style_c/outfits/vintage_burgundy_blouson.glb",
+              "format": "glb",
+              "report": {
+                "glbVersion": 2,
+                "vrmVersion": null,
+                "generator": "Khronos glTF Blender I/O v5.3.43",
+                "sizeMB": 3.04,
+                "counts": {
+                  "nodes": 21,
+                  "meshes": 1,
+                  "vertices": 64571,
+                  "triangles": 59991,
+                  "materials": 1,
+                  "textures": 3,
+                  "images": 3,
+                  "skins": 1,
+                  "joints": 19,
+                  "animations": 4,
+                  "morphTargets": 0
+                },
+                "extensionsUsed": [
+                  "KHR_draco_mesh_compression"
+                ],
+                "materialNames": [
+                  "Material_0"
+                ],
+                "animationNames": [
+                  "idle",
+                  "wave",
+                  "bounce",
+                  "poke"
+                ],
+                "morphTargetNames": [],
+                "vrmExpressions": [],
+                "rawMeshBounds": {
+                  "min": [
+                    -0.3446,
+                    0,
+                    -0.1061
+                  ],
+                  "max": [
+                    0.344,
+                    1.1567,
+                    0.1254
+                  ],
+                  "size": [
+                    0.6886,
+                    1.1567,
+                    0.2315
+                  ]
+                },
+                "warnings": [
+                  "Triangle count 59991 exceeds 50k real-time budget",
+                  "No morph targets / VRM expressions found",
+                  "Uses Draco compression (runtime requires DRACOLoader)"
+                ],
+                "sizeBytes": 3192052
+              }
+            },
+            {
+              "id": "campus_redblack_track",
+              "label": "红黑拼灰校园运动外套",
+              "modelPath": null
+            },
+            {
+              "id": "campus_polo_daily",
+              "label": "日常撞领红徽校服 Polo",
+              "modelPath": null
+            },
+            {
+              "id": "heather_gray_hoodie",
+              "label": "宽松浅麻灰连帽卫衣套装",
+              "modelPath": null
+            }
+          ],
+          "accessories": [
+            {
+              "id": "glasses_thin_black_square",
+              "label": "细黑大框圆角方镜",
+              "slot": "eyewear",
+              "enabledByDefault": true
+            },
+            {
+              "id": "milktea_cup_red",
+              "label": "红色吸管奶茶杯",
+              "slot": "hand_r",
+              "enabledByDefault": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
